@@ -135,7 +135,7 @@ These are programmer/data errors and will throw exceptions:
 - Add overflow:
   - previous + requested is not a safe integer -> RangeError
 
-Business rule failures (`not found`, `insufficient`) do not throw; they return a result with status explaining what happened.
+Business rule failures (`not_found`, `insufficient`) do not throw; they return a result with status explaining what happened.
 
 ## Limitations
 
